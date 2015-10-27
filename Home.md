@@ -1,4 +1,5 @@
-Ruby wiki 2015/2016
+# Ruby wiki 2015/2016
 
-[ ] Podstawowe instrukcje
-[ ] Listy
+### Spis treści
+* [ ] Podstawowe instrukcje
+* [ ] Listy
