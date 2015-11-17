@@ -1,5 +1,14 @@
 # Ruby wiki 2015/2016
 
 ### Spis treści
-* [ ] Podstawowe instrukcje
-* [ ] Listy
+* Pomoce naukowe
+  * [ ] Składnia
+  * [ ] Tablice
+  * [ ] Hash
+  * [ ] Enumerable
+* Wstęp do testowania
+  * [ ] Point
+  * [ ] Rectangle
+  * [ ] Vector
+  * [ ] Matrix
+  * [ ] Plane
