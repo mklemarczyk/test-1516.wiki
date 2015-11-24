@@ -4,7 +4,7 @@
 * Pomoce naukowe
   * [ ] Składnia
   * [ ] Tablice
-  * [ ] Hash
+  * [ ] [Hash](https://github.com/mklemarczyk/test-15-ruby/wiki/Hash)
   * [ ] Enumerable
 * Wstęp do testowania
   * [ ] Point
