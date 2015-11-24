@@ -9,4 +9,4 @@
 * Wstęp do testowania
   * [ ] Point
   * [ ] Rectangle
-  * [ ] Vector
+  * [x] [Vector](https://github.com/mklemarczyk/test-15-ruby/tree/master/example)
