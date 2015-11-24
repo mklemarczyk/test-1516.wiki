@@ -10,5 +10,3 @@
   * [ ] Point
   * [ ] Rectangle
   * [ ] Vector
-  * [ ] Matrix
-  * [ ] Plane
