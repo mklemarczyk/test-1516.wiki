@@ -2,7 +2,7 @@
 
 ### Spis treści
 * Pomoce naukowe
-  * [ ] Składnia
+  * [x] [Syntax](https://github.com/mklemarczyk/test-15-ruby/wiki/SyntaxVsPhp)
   * [ ] Tablice
   * [x] [Hash](https://github.com/mklemarczyk/test-15-ruby/wiki/Hash)
   * [ ] Enumerable
