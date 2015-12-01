@@ -3,7 +3,7 @@
 ### Spis treści
 * Pomoce naukowe
   * [x] [Syntax](https://github.com/mklemarczyk/test-15-ruby/wiki/SyntaxVsPhp)
-  * [ ] Tablice
+  * [x] [Tablice](https://github.com/mklemarczyk/test-15-ruby/wiki/Array)
   * [x] [Hash](https://github.com/mklemarczyk/test-15-ruby/wiki/Hash)
   * [ ] Enumerable
 * Wstęp do testowania
